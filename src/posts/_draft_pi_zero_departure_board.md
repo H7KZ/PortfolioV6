@@ -15,7 +15,7 @@ tags:
 
 # Building a real-time departure board with Rust, a Pi Zero 2, and an OLED — from scratch.
 
-My apartment is near a busy tram stop. I kept missing departures because I'd check my phone, see "3 minutes," take my
+I kept missing trams because I'd check my phone, see "3 minutes," take my
 time putting on shoes, and arrive to watch the tram pull away. I wanted a small wall-mounted display that showed the
 next few departures at a glance — always on when I walk past, off when the room is empty.
 
@@ -188,7 +188,7 @@ pixels × 21 = 126 pixels, leaving 2 pixels of margin.
 Every formatting decision flows from this constraint. The departure board shows up to 4 lines:
 
 ```
-Bořislavka        12:47   ← header: station name + clock
+Example St        12:47   ← header: station name + clock
   22   Nádraží Holešovice  3m ← line number, destination, minutes
   17   Budějovická        12m
    1   Nemocnice Motol    18m
